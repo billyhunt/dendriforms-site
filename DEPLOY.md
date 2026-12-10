@@ -72,15 +72,18 @@ problem.
 - The look is a quiet relative of the Alethia design system
   (<https://github.com/billyhunt/design-systems>, `systems/alethia`).
 - Colours: paper `#f2f0eb`, ink `#111111`, muted `#5f5c55`, hot `#ff3b00`.
-- The logo is a small tree of straight lines: a trunk, two right-angle
-  branches and three squares. It sits before the wordmark and is also the
-  favicon. The logo never changes.
-- Larger trees can grow. Where there is room (the back of the business card,
-  for example), a tree can have more branches. Every tree follows four rules:
-  straight lines only, right-angle branches, a square at the end of each
-  branch, and one orange square at the top.
+- The logo is a woodcut tree: a textured trunk and branches with leaves, one
+  leaf in the hot colour. It comes in two cuts. The full tree, with its grain
+  and leaf veins, is `tree.svg`, shown beside the hero headline on screens
+  960 px and wider. The solid silhouette, with no grain, sits before the
+  wordmark (inline in `index.html`) and is the favicon (`favicon.svg`, on a
+  paper square). Below about 48 px use the silhouette; the grain turns to noise.
+- Both cuts were traced with potrace from the artwork
+  `dendriforms-tree-logo-2.png`, with the ink set to `#111111` and the leaf to
+  `#ff3b00`. To change the tree, trace the artwork again; do not edit the
+  paths by hand.
 - The underline on "works." covers the word only, not the full stop.
-- The hot colour appears four times only: the top square of the tree mark, the
+- The hot colour appears in four places only: the hot leaf of the tree, the
   underline on "works.", and the two buttons. Keep it rare.
 - Type: Archivo 600 for headlines in sentence case, Archivo 400 for text,
   DM Mono capitals for small labels, Archivo Black for the wordmark only.
