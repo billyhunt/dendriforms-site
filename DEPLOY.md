@@ -85,11 +85,11 @@ problem.
   do not edit the paths by hand.
   - Leaf: pixels where red minus green is over 60 and red is over 120.
   - Full tree (`tree.svg`): upscale the artwork 3x (Lanczos); ink is every
-    other pixel with mean RGB under 100; drop specks and holes under 4 px (at
-    3x); coordinates to one decimal.
-  - Silhouette (nav mark, `favicon.svg`): artwork at 1x; ink is mean RGB under
-    137; drop specks and holes under 400 px; curve tolerance 0.5; whole-number
-    coordinates.
+    non-leaf pixel with mean RGB under 100; drop specks and holes under 4 px
+    (at 3x); coordinates to one decimal.
+  - Silhouette (nav mark, `favicon.svg`): artwork at 1x; ink is every non-leaf
+    pixel with mean RGB under 137; drop specks and holes under 400 px; curve
+    tolerance 0.5; whole-number coordinates.
   - Both: viewBox `32 36 470 470`, ink `#111111`, leaf `#ff3b00`,
     `fill-rule="evenodd"` where the cut has holes.
 - The underline on "works." covers the word only, not the full stop.
