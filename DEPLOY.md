@@ -78,13 +78,23 @@ problem.
   960 px and wider. The solid silhouette, with no grain, sits before the
   wordmark (inline in `index.html`) and is the favicon (`favicon.svg`, on a
   paper square). Below about 48 px use the silhouette; the grain turns to noise.
-- Both cuts were traced with potrace from the artwork
-  `dendriforms-tree-logo-2.png`, with the ink set to `#111111` and the leaf to
-  `#ff3b00`. To change the tree, trace the artwork again; do not edit the
-  paths by hand.
+- Both cuts were traced from the artwork `brand/dendriforms-tree-logo.png`
+  with potrace (the Python port, `potracer`). The `brand/` folder is published
+  with the site like every other non-Markdown file; that is fine, it is the
+  public logo. To change the tree, trace the artwork again with these settings;
+  do not edit the paths by hand.
+  - Leaf: pixels where red minus green is over 60 and red is over 120.
+  - Full tree (`tree.svg`): upscale the artwork 3x (Lanczos); ink is every
+    other pixel with mean RGB under 100; drop specks and holes under 4 px (at
+    3x); coordinates to one decimal.
+  - Silhouette (nav mark, `favicon.svg`): artwork at 1x; ink is mean RGB under
+    137; drop specks and holes under 400 px; curve tolerance 0.5; whole-number
+    coordinates.
+  - Both: viewBox `32 36 470 470`, ink `#111111`, leaf `#ff3b00`,
+    `fill-rule="evenodd"` where the cut has holes.
 - The underline on "works." covers the word only, not the full stop.
-- The hot colour appears in four places only: the hot leaf of the tree, the
-  underline on "works.", and the two buttons. Keep it rare.
+- The hot colour is kept for: the hot leaf on every copy of the tree, the
+  underline on "works.", and the two buttons. Use it nowhere else.
 - Type: Archivo 600 for headlines in sentence case, Archivo 400 for text,
   DM Mono capitals for small labels, Archivo Black for the wordmark only.
 - Corners are square. Rules are 2 px or 3 px. No shadows, no gradients.
