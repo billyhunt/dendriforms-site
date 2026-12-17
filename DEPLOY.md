@@ -72,16 +72,29 @@ problem.
 - The look is a quiet relative of the Alethia design system
   (<https://github.com/billyhunt/design-systems>, `systems/alethia`).
 - Colours: paper `#f2f0eb`, ink `#111111`, muted `#5f5c55`, hot `#ff3b00`.
-- The logo is a small tree of straight lines: a trunk, two right-angle
-  branches and three squares. It sits before the wordmark and is also the
-  favicon. The logo never changes.
-- Larger trees can grow. Where there is room (the back of the business card,
-  for example), a tree can have more branches. Every tree follows four rules:
-  straight lines only, right-angle branches, a square at the end of each
-  branch, and one orange square at the top.
+- The logo is a woodcut tree: a textured trunk and branches with leaves, one
+  leaf in the hot colour. It comes in two cuts. The full tree, with its grain
+  and leaf veins, is `tree.svg`, shown beside the hero headline on screens
+  960 px and wider. The solid silhouette, with no grain, sits before the
+  wordmark (inline in `index.html`) and is the favicon (`favicon.svg`, on a
+  paper square). Below about 48 px use the silhouette; the grain turns to noise.
+- Both cuts were traced from the artwork `brand/dendriforms-tree-logo.png`
+  with potrace (the Python port, `potracer`). The `brand/` folder is published
+  with the site like every other non-Markdown file; that is fine, it is the
+  public logo. To change the tree, trace the artwork again with these settings;
+  do not edit the paths by hand.
+  - Leaf: pixels where red minus green is over 60 and red is over 120.
+  - Full tree (`tree.svg`): upscale the artwork 3x (Lanczos); ink is every
+    non-leaf pixel with mean RGB under 100; drop specks and holes under 4 px
+    (at 3x); coordinates to one decimal.
+  - Silhouette (nav mark, `favicon.svg`): artwork at 1x; ink is every non-leaf
+    pixel with mean RGB under 137; drop specks and holes under 400 px; curve
+    tolerance 0.5; whole-number coordinates.
+  - Both: viewBox `32 36 470 470`, ink `#111111`, leaf `#ff3b00`,
+    `fill-rule="evenodd"` where the cut has holes.
 - The underline on "works." covers the word only, not the full stop.
-- The hot colour appears four times only: the top square of the tree mark, the
-  underline on "works.", and the two buttons. Keep it rare.
+- The hot colour is kept for: the hot leaf on every copy of the tree, the
+  underline on "works.", and the two buttons. Use it nowhere else.
 - Type: Archivo 600 for headlines in sentence case, Archivo 400 for text,
   DM Mono capitals for small labels, Archivo Black for the wordmark only.
 - Corners are square. Rules are 2 px or 3 px. No shadows, no gradients.
